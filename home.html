@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>T&T Furniture - Premium Furniture in Nigeria</title>
+
+  <style>
+    :root {
+      --primary: #2c5282;
+      --dark: #1a202c;
+      --light: #f7fafc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: var(--light);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3.2rem;
+      font-weight: 900;
+      color: var(--dark);
+      margin: 1.2em 0 0.6em;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+    }
+
+    h2, h3 {
+      color: var(--primary);
+      margin: 2rem 0 1rem;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.8rem;
+      margin: 2.5rem 0;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption {
+      padding: 1rem;
+      background: white;
+      text-align: center;
+      font-weight: 600;
+      color: var(--dark);
+    }
+
+    .hero-item {
+      grid-column: 1 / -1;
+    }
+
+    .hero-item img {
+      height: 500px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 38px;
+      margin: 0.8rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: white;
+      background: var(--primary);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #2a4365;
+      transform: translateY(-3px);
+    }
+
+    .btn-secondary {
+      background: #4a5568;
+    }
+
+    .btn-secondary:hover {
+      background: #2d3748;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.9s ease-out;
+    }
+
+    .fade-in.appear {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Lightbox */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 9999;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #lightbox img {
+      max-width: 92%;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 0 60px rgba(0,0,0,0.6);
+    }
+
+    #close-btn {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      color: white;
+      font-size: 3.5rem;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Welcome to T&T Furniture</h1>
+
+  <h2>Our Furniture Categories</h2>
+
+  <p style="text-align:center; font-size:1.3rem; max-width:700px; margin:0 auto 3rem;">
+    <strong>OUR MISSION:</strong><br>
+    To transform living and working spaces across Nigeria with stylish, sustainable, and long-lasting furniture that brings comfort, joy, and pride to everyday life.
+  </p>
+
+  <div class="gallery">
+
+    <div class="gallery-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9HkZT.4cc10e99-7e3e-43d6-9486-d88ef9bb10db.jpeg" alt="Marble center table">
+      <div class="caption">Elegant Marble Center Table</div>
+    </div>
+
+    <div class="gallery-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9HVOW.e7015b17-2e82-4d64-b714-51ca9681d313.jpeg" alt="Various center tables">
+      <div class="caption">Modern Center Table Collection</div>
+    </div>
+
+    <div class="gallery-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9Hfm0.6db1e174-4ba5-48ac-9e3c-19dbff5cf14b.jpeg" alt="Marble center table 2">
+      <div class="caption">Luxury Marble Design</div>
+    </div>
+
+    <div class="gallery-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9HZHr.77999f6b-7ded-44d6-bf5a-c3fcdcd31e44.jpeg" alt="Center table with shelf">
+      <div class="caption">Center Table with Storage Shelf</div>
+    </div>
+
+    <div class="gallery-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9HHoc.0693a420-1cc3-4e53-ab7d-d175850c6aa9.jpeg" alt="Complete sofa set">
+      <div class="caption">Complete Modern Sofa Set</div>
+    </div>
+
+    <!-- Hero image -->
+    <div class="gallery-item hero-item fade-in">
+      <img src="https://i.im.ge/2026/01/15/G9HphL.fb881a13-9081-4f13-8deb-3219c85ae4a2.jpeg" alt="L-Shape sofa">
+      <div class="caption">Stylish L-Shape Sofa with Bucket Seat</div>
+    </div>
+
+  </div>
+
+  <h3>We Specialize In These Popular Designs:</h3>
+  <ul style="list-style: none; text-align:center; font-size:1.3rem; margin:2rem 0;">
+    <li>• L Shape</li>
+    <li>• B Back</li>
+    <li>• Sparrow</li>
+    <li>• Four Corner</li>
+    <li>• Old Gbelegbe</li>
+  </ul>
+
+  <div style="text-align:center; margin:4rem 0;">
+    <a href="https://wa.me/2348100841893?text=Hello%20T%26T%20Furniture!%20I'm%20interested%20in..." 
+       class="btn" target="_blank">Shop Now</a>
+    <button class="btn btn-secondary" onclick="swapChair()">Swap Old Chair</button>
+  </div>
+
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <span id="close-btn">&times;</span>
+  <img id="lightbox-img" src="" alt="Enlarged product">
+</div>
+
+<script>
+// 1. Gallery Lightbox
+const galleryItems = document.querySelectorAll('.gallery-item');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeBtn = document.getElementById('close-btn');
+
+galleryItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const imgSrc = item.querySelector('img').src;
+    lightboxImg.src = imgSrc;
+    lightbox.style.display = 'flex';
+  });
+});
+
+closeBtn.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) lightbox.style.display = 'none';
+});
+
+// 2. Fade-in on scroll
+const fadeElements = document.querySelectorAll('.fade-in');
+
+const appearOptions = {
+  threshold: 0.15,
+  rootMargin: "0px 0px -80px 0px"
+};
+
+const appearOnScroll = new IntersectionObserver((entries, observer) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('appear');
+    observer.unobserve(entry.target);
+  });
+}, appearOptions);
+
+fadeElements.forEach(el => {
+  appearOnScroll.observe(el);
+});
+
+// 3. Swap Old Chair fun interaction
+function swapChair() {
+  alert("Great choice! 🎉\n\nSend us clear photos of your old chair(s) via WhatsApp and we'll give you the best swap offer possible!\n\nClick OK → then click the button again to open WhatsApp");
+  setTimeout(() => {
+    window.open("https://wa.me/2348100841893?text=Hello%20T%26T%20Furniture!%20I%20want%20to%20swap%20my%20old%20chair(s)%20%E2%9D%A4%EF%B8%8F", "_blank");
+  }, 800);
+}
+</script>
+
+</body>
+</html>
